@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Omar Website</title>
+
+<style>
+body {
+  background: #0b1020;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+  padding: 80px 15px;
+}
+
+h1 {
+  color: #00e5ff;
+}
+
+button {
+  background: #00e5ff;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Welcome to Omar's Website</h1>
+<p>My first website 👨‍💻</p>
+
+<button onclick="alert('Welcome!')">
+Click Me
+</button>
+
+</body>
+</html>
